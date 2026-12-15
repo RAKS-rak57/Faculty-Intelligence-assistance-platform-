@@ -1,0 +1,13 @@
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+backend/config/
+
+.env
+.env.local
+
+*.mp4
+*.log
+
+dist/
+build/

@@ -1,0 +1,271 @@
+<SOAP-ENV:Envelope xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:SOAP-ENV="http://schemas.xmlsoap.org/soap/envelope/" xmlns:clr="http://schemas.microsoft.com/soap/encoding/clr/1.0" SOAP-ENV:encodingStyle="http://schemas.xmlsoap.org/soap/encoding/">
+<SOAP-ENV:Body>
+<a1:Subchart id="ref-1" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mName id="ref-3">main</mName>
+<mComponents href="#ref-4"/>
+<mTab_Num>0</mTab_Num>
+<mCollapsed>false</mCollapsed>
+</a1:Subchart>
+<SOAP-ENC:Array id="ref-4" SOAP-ENC:arrayType="a1:Component[25]" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<item href="#ref-5"/>
+<item href="#ref-6"/>
+<item href="#ref-7"/>
+<item href="#ref-8"/>
+<item href="#ref-9"/>
+<item href="#ref-10"/>
+<item href="#ref-11"/>
+<item href="#ref-12"/>
+<item href="#ref-13"/>
+<item href="#ref-14"/>
+<item href="#ref-15"/>
+<item href="#ref-16"/>
+<item href="#ref-17"/>
+<item href="#ref-18"/>
+<item href="#ref-19"/>
+<item href="#ref-20"/>
+<item href="#ref-21"/>
+<item href="#ref-22"/>
+<item href="#ref-23"/>
+<item href="#ref-24"/>
+<item href="#ref-25"/>
+<item href="#ref-26"/>
+<item href="#ref-27"/>
+<item href="#ref-28"/>
+<item href="#ref-29"/>
+</SOAP-ENC:Array>
+<a1:Oval id="ref-5" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-30">Start</mText>
+<mX>212</mX>
+<mY>30</mY>
+<mWidth>120</mWidth>
+<mHeight>60</mHeight>
+<mColor>-16744448</mColor>
+<mType>start</mType>
+</a1:Oval>
+<a1:Parallelogram id="ref-6" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-31">GET str</mText>
+<mPrompt id="ref-32">Enter a lowercase string</mPrompt>
+<mX>212</mX>
+<mY>120</mY>
+<mWidth>160</mWidth>
+<mHeight>60</mHeight>
+<mColor>-256</mColor>
+<mType>input</mType>
+</a1:Parallelogram>
+<a1:Rectangle id="ref-7" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-33">n &#8592; Length_Of(str)</mText>
+<mX>212</mX>
+<mY>210</mY>
+<mWidth>200</mWidth>
+<mHeight>50</mHeight>
+<mColor>-1</mColor>
+</a1:Rectangle>
+<a1:Rectangle id="ref-8" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-34">found &#8592; "No"</mText>
+<mX>212</mX>
+<mY>280</mY>
+<mWidth>160</mWidth>
+<mHeight>50</mHeight>
+<mColor>-1</mColor>
+</a1:Rectangle>
+<a1:Rectangle id="ref-9" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-35">i &#8592; 1</mText>
+<mX>212</mX>
+<mY>350</mY>
+<mWidth>120</mWidth>
+<mHeight>50</mHeight>
+<mColor>-1</mColor>
+</a1:Rectangle>
+<a1:Loop id="ref-10" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-36">i &lt;= n AND found = "No"</mText>
+<mX>212</mX>
+<mY>420</mY>
+<mWidth>220</mWidth>
+<mHeight>50</mHeight>
+<mColor>-16776961</mColor>
+<mType>while</mType>
+</a1:Loop>
+<a1:Rectangle id="ref-11" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-37">j &#8592; i + 1</mText>
+<mX>212</mX>
+<mY>490</mY>
+<mWidth>130</mWidth>
+<mHeight>50</mHeight>
+<mColor>-1</mColor>
+</a1:Rectangle>
+<a1:Loop id="ref-12" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-38">j &lt;= n</mText>
+<mX>212</mX>
+<mY>560</mY>
+<mWidth>160</mWidth>
+<mHeight>50</mHeight>
+<mColor>-16776961</mColor>
+<mType>while</mType>
+</a1:Loop>
+<a1:IF_Control id="ref-13" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-39">str[j] &lt; str[i] AND found = "No"</mText>
+<mX>212</mX>
+<mY>640</mY>
+<mWidth>280</mWidth>
+<mHeight>60</mHeight>
+<mColor>-65536</mColor>
+</a1:IF_Control>
+<a1:Rectangle id="ref-14" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-40">c1 &#8592; str[i]</mText>
+<mX>120</mX>
+<mY>730</mY>
+<mWidth>140</mWidth>
+<mHeight>50</mHeight>
+<mColor>-1</mColor>
+</a1:Rectangle>
+<a1:Rectangle id="ref-15" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-41">c2 &#8592; str[j]</mText>
+<mX>120</mX>
+<mY>800</mY>
+<mWidth>140</mWidth>
+<mHeight>50</mHeight>
+<mColor>-1</mColor>
+</a1:Rectangle>
+<a1:Rectangle id="ref-16" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-42">found &#8592; "Yes"</mText>
+<mX>120</mX>
+<mY>870</mY>
+<mWidth>160</mWidth>
+<mHeight>50</mHeight>
+<mColor>-1</mColor>
+</a1:Rectangle>
+<a1:Rectangle id="ref-17" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-43">j &#8592; j + 1</mText>
+<mX>212</mX>
+<mY>950</mY>
+<mWidth>130</mWidth>
+<mHeight>50</mHeight>
+<mColor>-1</mColor>
+</a1:Rectangle>
+<a1:Rectangle id="ref-18" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-44">i &#8592; i + 1</mText>
+<mX>212</mX>
+<mY>1030</mY>
+<mWidth>130</mWidth>
+<mHeight>50</mHeight>
+<mColor>-1</mColor>
+</a1:Rectangle>
+<a1:IF_Control id="ref-19" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-45">found = "Yes"</mText>
+<mX>212</mX>
+<mY>1110</mY>
+<mWidth>200</mWidth>
+<mHeight>60</mHeight>
+<mColor>-65536</mColor>
+</a1:IF_Control>
+<a1:Rectangle id="ref-20" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-46">k &#8592; 1</mText>
+<mX>120</mX>
+<mY>1190</mY>
+<mWidth>120</mWidth>
+<mHeight>50</mHeight>
+<mColor>-1</mColor>
+</a1:Rectangle>
+<a1:Loop id="ref-21" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-47">k &lt;= n</mText>
+<mX>120</mX>
+<mY>1260</mY>
+<mWidth>160</mWidth>
+<mHeight>50</mHeight>
+<mColor>-16776961</mColor>
+<mType>while</mType>
+</a1:Loop>
+<a1:IF_Control id="ref-22" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-48">str[k] = c1</mText>
+<mX>120</mX>
+<mY>1340</mY>
+<mWidth>180</mWidth>
+<mHeight>60</mHeight>
+<mColor>-65536</mColor>
+</a1:IF_Control>
+<a1:Rectangle id="ref-23" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-49">str[k] &#8592; c2</mText>
+<mX>40</mX>
+<mY>1430</mY>
+<mWidth>140</mWidth>
+<mHeight>50</mHeight>
+<mColor>-1</mColor>
+</a1:Rectangle>
+<a1:IF_Control id="ref-24" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-50">str[k] = c2</mText>
+<mX>200</mX>
+<mY>1430</mY>
+<mWidth>180</mWidth>
+<mHeight>60</mHeight>
+<mColor>-65536</mColor>
+</a1:IF_Control>
+<a1:Rectangle id="ref-25" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-51">str[k] &#8592; c1</mText>
+<mX>200</mX>
+<mY>1520</mY>
+<mWidth>140</mWidth>
+<mHeight>50</mHeight>
+<mColor>-1</mColor>
+</a1:Rectangle>
+<a1:Rectangle id="ref-26" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-52">k &#8592; k + 1</mText>
+<mX>120</mX>
+<mY>1600</mY>
+<mWidth>130</mWidth>
+<mHeight>50</mHeight>
+<mColor>-1</mColor>
+</a1:Rectangle>
+<a1:Parallelogram id="ref-27" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-53">PUT "Lexicographically smallest string = " + str</mText>
+<mX>212</mX>
+<mY>1700</mY>
+<mWidth>340</mWidth>
+<mHeight>60</mHeight>
+<mColor>-256</mColor>
+<mType>output</mType>
+</a1:Parallelogram>
+<a1:Oval id="ref-28" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mText id="ref-54">End</mText>
+<mX>212</mX>
+<mY>1790</mY>
+<mWidth>120</mWidth>
+<mHeight>60</mHeight>
+<mColor>-16744448</mColor>
+<mType>end</mType>
+</a1:Oval>
+<a1:Connector id="ref-29" xmlns:a1="http://schemas.microsoft.com/clr/nsassem/raptor/raptor%2C%20Version%3D1.0.0.0%2C%20Culture%3Dneutral%2C%20PublicKeyToken%3Dnull">
+<mConnections>
+<connection from="ref-5" to="ref-6"/>
+<connection from="ref-6" to="ref-7"/>
+<connection from="ref-7" to="ref-8"/>
+<connection from="ref-8" to="ref-9"/>
+<connection from="ref-9" to="ref-10"/>
+<connection from="ref-10" to="ref-11" type="body"/>
+<connection from="ref-11" to="ref-12"/>
+<connection from="ref-12" to="ref-13" type="body"/>
+<connection from="ref-13" to="ref-14" type="yes"/>
+<connection from="ref-14" to="ref-15"/>
+<connection from="ref-15" to="ref-16"/>
+<connection from="ref-13" to="ref-17" type="no"/>
+<connection from="ref-16" to="ref-17"/>
+<connection from="ref-17" to="ref-12" type="loop_back"/>
+<connection from="ref-12" to="ref-18" type="exit"/>
+<connection from="ref-18" to="ref-10" type="loop_back"/>
+<connection from="ref-10" to="ref-19" type="exit"/>
+<connection from="ref-19" to="ref-20" type="yes"/>
+<connection from="ref-20" to="ref-21"/>
+<connection from="ref-21" to="ref-22" type="body"/>
+<connection from="ref-22" to="ref-23" type="yes"/>
+<connection from="ref-22" to="ref-24" type="no"/>
+<connection from="ref-24" to="ref-25" type="yes"/>
+<connection from="ref-23" to="ref-26"/>
+<connection from="ref-24" to="ref-26" type="no"/>
+<connection from="ref-25" to="ref-26"/>
+<connection from="ref-26" to="ref-21" type="loop_back"/>
+<connection from="ref-21" to="ref-27" type="exit"/>
+<connection from="ref-19" to="ref-27" type="no"/>
+<connection from="ref-27" to="ref-28"/>
+</mConnections>
+</a1:Connector>
+</SOAP-ENV:Body>
+</SOAP-ENV:Envelope>
